@@ -9,6 +9,7 @@ import {
   Building2,
 } from "lucide-react";
 import logo from "../assets/footerlogo.png";
+import stravedaLogo from "../assets/straveda-logo-white-cropped.png";
 
 const Footer = () => {
   const email = "atharvaenterprisensk@gmail.com";
@@ -222,13 +223,14 @@ const Footer = () => {
 
             <div className="min-w-0 space-y-5">
               {/* WORKS ADDRESS */}
-              <div className="min-w-0">
-                <p className="mb-2 flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-slate-400">
-                  <MapPin className="h-4 w-4 shrink-0 text-[#0098db]" />
+              <div className="flex min-w-0 items-start gap-2">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#0098db]" />
+                <div className="min-w-0">
+                  <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-400">
                   Works Address
-                </p>
+                  </p>
 
-                <a
+                  <a
                   href={mapUrl}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -240,19 +242,20 @@ const Footer = () => {
                     Near Reliance Petrol Pump,
                     Gulmohar Vihar, Anandvalli,
                     Nashik, Maharashtra – 422007.
-                </a>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
         </div>
 
         {/* BOTTOM BAR */}
-        <div className="mt-2 flex flex-col items-center justify-between gap-4 border-t border-slate-800 pt-5 text-center sm:flex-row sm:text-left">
-          <p className="text-sm text-slate-400">
+        <div className="mt-2 grid grid-cols-1 items-center gap-4 border-t border-slate-800 pt-5 text-center sm:grid-cols-3 sm:text-left lg:grid-cols-[1.1fr_0.78fr_0.95fr_1.05fr_1.15fr] lg:gap-x-3 xl:gap-x-4">
+          <p className="text-sm text-slate-400 lg:col-span-2">
             © {new Date().getFullYear()} Atharva Enterprises. All rights reserved.
           </p>
 
-          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3">
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3 sm:justify-self-center lg:col-span-2">
             <span className="flex items-center gap-2 whitespace-nowrap text-sm text-slate-400">
               <ShieldCheck className="h-4 w-4 shrink-0 text-[#0098db]" />
               Safety First Certified
@@ -263,7 +266,19 @@ const Footer = () => {
               100% On-Time Completion
             </span>
           </div>
+
+          <div className="flex flex-col items-center gap-1 sm:items-end sm:justify-self-end lg:col-start-5 lg:items-start lg:justify-self-start">
+            <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-400">
+              Developed by
+            </span>
+            <img
+              src={stravedaLogo}
+              alt="Straveda"
+              className="h-auto w-28 object-contain"
+            />
+          </div>
         </div>
+
       </div>
     </footer>
   );
