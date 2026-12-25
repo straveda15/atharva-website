@@ -7,7 +7,7 @@ import project3 from "../assets/project3.avif";
 import project4 from "../assets/project4.webp";
 import project5 from "../assets/project5.webp";
 import project6 from "../assets/project6.webp";
-import project7 from "../assets/project7.webp";
+import project7 from "../assets/bcj-group-logo.png";
 import project8 from "../assets/project8.webp";
 import project9 from "../assets/project9.webp";
 import project10 from "../assets/project10.webp";
@@ -20,6 +20,8 @@ import project16 from "../assets/project16.png";
 import project17 from "../assets/project17.jpg";
 import project18 from "../assets/project18.webp";
 import project19 from "../assets/project19.jpg";
+import project20 from "../assets/mahindra-tractors-with-tractor.png";
+import project21 from "../assets/kidzee-logo.png";
 
 /* ------------------------------------------------------------------ */
 /* Project Images                                                     */
@@ -45,6 +47,8 @@ const projectImages = {
   17: project17,
   18: project18,
   19: project19,
+  20: project20,
+  21: project21,
 };
 
 /* ------------------------------------------------------------------ */
@@ -119,6 +123,18 @@ const additionalProjects = [
     location: "Igatpuri, Nashik",
     slug: "prabhav-manas",
   },
+  {
+    id: 20,
+    client: "Mahindra Tractors",
+    location: "Ashok Nagar, Madhya Pradesh",
+    slug: "mahindra-tractors-branding",
+  },
+  {
+    id: 21,
+    client: "Kidzee Elementary School",
+    location: "Ashok Nagar, Madhya Pradesh",
+    slug: "kidzee-elementary-school",
+  },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -128,8 +144,10 @@ const additionalProjects = [
 const getCardImageClass = (id) => {
   switch (id) {
     case 1:
-    case 7:
       return "scale-[1.9]";
+
+    case 7:
+      return "max-w-[96%]";
 
     case 2:
     case 3:
